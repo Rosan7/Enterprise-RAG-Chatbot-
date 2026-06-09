@@ -1,0 +1,49 @@
+services:
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+
+    container_name: rag-backend
+
+    ports:
+      - "8000:8000"
+
+    env_file:
+      - ./backend/.env
+
+    volumes:
+      - ./backend/storage:/app/storage
+
+    restart: unless-stopped
+
+  gateway:
+    build:
+      context: ./gateway
+      dockerfile: Dockerfile
+
+    container_name: rag-gateway
+
+    ports:
+      - "5000:5000"
+
+    depends_on:
+      - backend
+
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+
+    container_name: rag-frontend
+
+    ports:
+      - "5173:5173"
+
+    depends_on:
+      - gateway
+
+    restart: unless-stopped

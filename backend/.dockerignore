@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+*.pyo
+
+.env
+
+storage/*.index
+storage/*.tmp
+
+.git

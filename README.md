@@ -284,15 +284,7 @@ Backend  : http://localhost:8000
 
 ---
 
-# 👨‍💻 Author
+# Author
 
 **Rosan Sen**
 
-AI / GenAI Engineer
-
-* Python
-* FastAPI
-* LLM Applications
-* RAG Systems
-* Machine Learning
-* Generative AI

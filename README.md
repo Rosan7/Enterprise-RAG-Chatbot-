@@ -258,20 +258,6 @@ Backend  : http://localhost:8000
 
 ---
 
-# 📈 Future Enhancements
-
-* Role-Based Access Control (RBAC)
-* Multi-user Chat Sessions
-* Azure OpenAI Integration
-* PostgreSQL Metadata Store
-* LangGraph Agent Workflow
-* Evaluation Framework (RAGAS)
-* Streaming Responses
-* Document Versioning
-* Kubernetes Deployment
-
----
-
 # 💡 Key Learning Outcomes
 
 * Retrieval-Augmented Generation (RAG)
